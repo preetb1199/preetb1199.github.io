@@ -1,0 +1,40 @@
+name: Sync Google Scholar Metrics
+
+on:
+  schedule:
+    # Weekly sync every Monday at 13:00 UTC
+    - cron: "0 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-scholar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest public Google Scholar metrics
+        run: python3 scripts/update_scholar_stats.py
+
+      - name: Run SEO regression audit
+        run: python3 scripts/seo_audit.py
+
+      - name: Commit and push updated Scholar metrics if changed
+        run: |
+          if ! git diff --quiet assets/scholar-stats.json publications.html; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/scholar-stats.json publications.html
+            git commit -m "Update Google Scholar citation metrics"
+            git push
+          else
+            echo "No Google Scholar metric changes to commit."
+          fi
