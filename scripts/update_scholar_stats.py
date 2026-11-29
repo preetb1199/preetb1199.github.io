@@ -12,9 +12,11 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -25,7 +27,63 @@ SCHOLAR_ID = "dpuZ0_IAAAAJ"
 SCHOLAR_URL = f"https://scholar.google.com/citations?user={SCHOLAR_ID}&hl=en"
 
 
+def fetch_via_serpapi(api_key: str) -> dict | None:
+    params = urllib.parse.urlencode(
+        {
+            "engine": "google_scholar_author",
+            "author_id": SCHOLAR_ID,
+            "hl": "en",
+            "api_key": api_key,
+        }
+    )
+    url = f"https://serpapi.com/search.json?{params}"
+    try:
+        with urllib.request.urlopen(url, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="replace"))
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+        print(f"SerpAPI request failed ({exc}); keeping existing verified metrics.")
+        return None
+
+    table = data.get("cited_by", {}).get("table", [])
+    if len(table) < 3:
+        print("SerpAPI response missing cited_by table; keeping existing verified metrics.")
+        return None
+
+    def extract_pair(row: dict, key: str) -> tuple[int, int, str]:
+        inner = row.get(key, {})
+        all_val = int(inner["all"])
+        recent_key = next((k for k in inner if k.startswith("since_")), None)
+        recent_val = int(inner[recent_key]) if recent_key else all_val
+        label = recent_key.replace("_", " ") if recent_key else "recent"
+        return all_val, recent_val, label
+
+    try:
+        c_all, c_rec, label = extract_pair(table[0], "citations")
+        h_all, h_rec, _ = extract_pair(table[1], "h_index")
+        i_all, i_rec, _ = extract_pair(table[2], "i10_index")
+    except (KeyError, ValueError, TypeError) as exc:
+        print(f"Unexpected SerpAPI table structure ({exc}); keeping existing verified metrics.")
+        return None
+
+    return {
+        "citations_all": c_all,
+        "citations_recent": c_rec,
+        "h_index_all": h_all,
+        "h_index_recent": h_rec,
+        "i10_index_all": i_all,
+        "i10_index_recent": i_rec,
+        "recent_label": label,
+        "updated_date": dt.date.today().isoformat(),
+        "profile_url": f"https://scholar.google.com/citations?user={SCHOLAR_ID}",
+    }
+
+
 def fetch_scholar_metrics() -> dict | None:
+    api_key = os.environ.get("SERPAPI_API_KEY", "").strip()
+    if api_key:
+        print("Using configured SERPAPI_API_KEY for Google Scholar author sync.")
+        return fetch_via_serpapi(api_key)
+
     req = urllib.request.Request(
         SCHOLAR_URL,
         headers={
