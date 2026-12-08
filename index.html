@@ -166,7 +166,7 @@
       <div class="stat-label">First-Author LIGO Paper<br>O4 CW Hardware-Injection Monitoring</div>
     </div>
     <div class="stat-card">
-      <div class="stat-value">6 Live Sites</div>
+      <div class="stat-value">10+ Live Sites</div>
       <div class="stat-label">Public Reproducible Codebases<br>&amp; Interactive Project Pages</div>
     </div>
   </div>
@@ -281,48 +281,84 @@
             <a class="card-link-ghost" href="https://arxiv.org/abs/2609.08071" target="_blank" rel="noopener noreferrer">arXiv &nearr;</a>
           </div>
         </article>
-      </div>
-    </section>
-
-    <section id="active-tracks">
-      <div class="section-head">
-        <h2>Active Research Directions (Manuscripts in Preparation)</h2>
-        <a href="/research/#upcoming">See scope &amp; upcoming releases &rarr;</a>
-      </div>
-      <div class="grid-3">
-        <div class="project-card">
+        <article class="project-card accent-navy">
           <div class="card-meta">
-            <span class="card-tag tag-navy">Agentic Security</span>
-            <span class="metric-chip">Baseline Staged</span>
+            <span class="card-tag tag-navy">Agentic Security &middot; v3.2.1</span>
+            <span class="metric-chip">156 Tests &middot; Provenance</span>
           </div>
-          <h3>AgentSentry &amp; Runtime Defenses</h3>
+          <h3>AgentSentry</h3>
           <p>
-            Fail-closed pre-execution provenance tracking, capability attestation, and runtime recovery mechanisms
-            defending tool-using AI agents against indirect prompt injection and hijacking.
+            Deterministic-primary pre-execution runtime security baseline combining argument provenance tracking,
+            capability attestation, and fail-closed blocking for tool-using AI agents.
           </p>
-        </div>
-        <div class="project-card">
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/AgentSentry/">Project Page &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/AgentSentry" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-amber">
           <div class="card-meta">
-            <span class="card-tag tag-amber">Strategic Robustness</span>
-            <span class="metric-chip">Baseline Staged</span>
+            <span class="card-tag tag-amber">Strategic Robustness &middot; v2.1</span>
+            <span class="metric-chip">Zero-PII Harness</span>
           </div>
           <h3>Gaming the Gatekeeper</h3>
           <p>
-            Investigating truth-constrained strategic optimization against LLM evaluators and designing
-            information-preserving defenses that separate substance from surface presentation.
+            Zero-PII open-source evaluation harness for studying truth-constrained strategic optimization against
+            LLM evaluators with lexical/claim fidelity gates and pre-flight cost estimation.
           </p>
-        </div>
-        <div class="project-card">
-          <div class="card-meta">
-            <span class="card-tag">Post-Training &amp; RLVR</span>
-            <span class="metric-chip">Baselines Staged</span>
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/Gatekeeper/">Project Page &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/Gatekeeper" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
           </div>
-          <h3>Safety Post-Training &amp; Agentic RL</h3>
+        </article>
+
+        <article class="project-card accent-teal">
+          <div class="card-meta">
+            <span class="card-tag">Factual Reliability &middot; v0.1.0</span>
+            <span class="metric-chip">Metric Hygiene</span>
+          </div>
+          <h3>Etyluno</h3>
           <p>
-            Audited LoRA SFT/DPO injection defenses (RAI-Gate), verifiable-reward RL testbeds (OpsAgent-RL), and
-            principled post-training methods preserving reasoning generalization under format constraints.
+            Research program on reliable intelligence beyond hallucinations, releasing zero-dependency metric-hygiene
+            primitives separating abstention, fixed-population reduction, and paired C2W regressions.
           </p>
-        </div>
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/Etyluno/">Project Page &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/Etyluno" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
+          </div>
+        </article>
+        <article class="project-card accent-teal">
+          <div class="card-meta">
+            <span class="card-tag">Agentic RL &middot; v1.0</span>
+            <span class="metric-chip">69 Tests &middot; SFT&ndash;GRPO</span>
+          </div>
+          <h3>OpsAgent-RL</h3>
+          <p>
+            Pure-PyTorch LoRA post-training testbed combining a Common Random Numbers fulfillment-center POMDP
+            simulator, 7 allow-listed JSON tools, SFT/RFT/DPO/IPO/GRPO trainers, and off-policy evaluation.
+          </p>
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/OpsAgent-RL/">Project Page &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/OpsAgent-RL" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-navy">
+          <div class="card-meta">
+            <span class="card-tag tag-navy">Safety Post-Training &middot; v1.0</span>
+            <span class="metric-chip">50 Tests &middot; FixedDPO</span>
+          </div>
+          <h3>RAI-Gate / Injection-Defense</h3>
+          <p>
+            Leak-audited LoRA SFT &amp; DPO post-training pipeline for indirect prompt-injection resilience on BIPIA
+            and ACL 2026 transfer, with exact gradient-accumulation DPO fixes and statistical testing.
+          </p>
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/RAI-Gate/">Project Page &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/RAI-Gate" target="_blank" rel="noopener noreferrer">Code &nearr;</a>
+          </div>
+        </article>
       </div>
     </section>
 
