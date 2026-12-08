@@ -1,96 +1,321 @@
 <!DOCTYPE html>
-
-<html data-theme="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="light dark" name="color-scheme"/><meta content="#fbfcfe" name="theme-color"/><meta content="Explore nine research projects by Preet Baxi across AI agent security, prompt injection, LLM-as-a-judge evaluation, post-training, and LIGO signal validation." name="description"/><meta content="Preet Baxi" name="author"/><meta content="index,follow,max-image-preview:large" name="robots"/><title>AI Safety, LLM Evaluation &amp; LIGO Research | Preet Baxi</title><link href="../assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="../assets/styles.css?v=seo2026" rel="stylesheet"/>
-<link rel="canonical" href="https://www.preet-baxi.com/research/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Preet Baxi | Research">
-<meta property="og:title" content="AI Safety, LLM Evaluation &amp; LIGO Research | Preet Baxi">
-<meta property="og:description" content="Explore nine research projects by Preet Baxi across AI agent security, prompt injection, LLM-as-a-judge evaluation, post-training, and LIGO signal validation.">
-<meta property="og:url" content="https://www.preet-baxi.com/research/">
-<meta property="og:image" content="https://www.preet-baxi.com/assets/portrait-high-resolution.png">
-<meta property="og:image:width" content="1122">
-<meta property="og:image:height" content="1402">
-<meta property="og:image:alt" content="Preet Baxi, researcher in AI safety, LLM evaluation, and LIGO signal validation">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="AI Safety, LLM Evaluation &amp; LIGO Research | Preet Baxi">
-<meta name="twitter:description" content="Explore nine research projects by Preet Baxi across AI agent security, prompt injection, LLM-as-a-judge evaluation, post-training, and LIGO signal validation.">
-<meta name="twitter:image" content="https://www.preet-baxi.com/assets/portrait-high-resolution.png">
-<meta name="twitter:image:alt" content="Preet Baxi, researcher in AI safety, LLM evaluation, and LIGO signal validation">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "CollectionPage",
-      "@id": "https://www.preet-baxi.com/research/#webpage",
-      "name": "AI Safety, LLM Evaluation & LIGO Research",
-      "url": "https://www.preet-baxi.com/research/",
-      "description": "Explore nine research projects by Preet Baxi across AI agent security, prompt injection, LLM-as-a-judge evaluation, post-training, and LIGO signal validation.",
-      "inLanguage": "en",
-      "isPartOf": {
-        "@id": "https://www.preet-baxi.com/#website"
-      },
-      "about": {
-        "@id": "https://www.preet-baxi.com/#person"
-      },
-      "mainEntity": {
-        "@type": "ItemList",
-        "name": "Research Projects by Preet Baxi",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "AgentSentry — Runtime Security for Tool-Using AI Agents", "url": "https://www.preet-baxi.com/research/agentsentry.html"},
-          {"@type": "ListItem", "position": 2, "name": "Prompt Injection in LLM Résumé Screening (ACL 2026)", "url": "https://www.preet-baxi.com/research/prompt-injection-screening.html"},
-          {"@type": "ListItem", "position": 3, "name": "Gaming the Gatekeeper", "url": "https://www.preet-baxi.com/research/gaming-the-gatekeeper.html"},
-          {"@type": "ListItem", "position": 4, "name": "CORA — Calibration and Failure Detection in LLM Decision Agents", "url": "https://www.preet-baxi.com/research/cora.html"},
-          {"@type": "ListItem", "position": 5, "name": "MetaAudit — Auditing LLM-as-a-Judge Reliability", "url": "https://www.preet-baxi.com/research/metaaudit.html"},
-          {"@type": "ListItem", "position": 6, "name": "RAI-Gate — Safety Post-Training and Release Evaluation", "url": "https://www.preet-baxi.com/research/rai-gate.html"},
-          {"@type": "ListItem", "position": 7, "name": "OpsAgent-RL — Verifiable-Reward RL for Tool-Using Agents", "url": "https://www.preet-baxi.com/research/opsagent-rl.html"},
-          {"@type": "ListItem", "position": 8, "name": "Cost-Aware Routing of LLM Judges", "url": "https://www.preet-baxi.com/research/cost-aware-llm-judges.html"},
-          {"@type": "ListItem", "position": 9, "name": "LIGO Continuous-Wave Hardware Injection Monitoring", "url": "https://www.preet-baxi.com/research/ligo-monitoring.html"}
-        ]
-      },
-      "breadcrumb": {
-        "@id": "https://www.preet-baxi.com/research/#breadcrumb"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://www.preet-baxi.com/#person",
-      "name": "Preet Baxi",
-      "url": "https://www.preet-baxi.com/",
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "University of Michigan",
-        "url": "https://umich.edu/"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.preet-baxi.com/research/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.preet-baxi.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Research",
-          "item": "https://www.preet-baxi.com/research/"
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Projects | Preet Baxi — AI Safety, LLM Evaluation &amp; LIGO</title>
+  <meta name="description" content="Explore open-source research projects by Preet Baxi across LLM-as-a-judge evaluation (MetaAudit), decision reliability (CORA), prompt injection (ACL 2026), LIGO signal validation (CQG 2026), adaptive LLM orchestration, and agent security.">
+  <meta name="author" content="Preet Baxi">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css?v=202612">
+  <link rel="canonical" href="https://www.preet-baxi.com/research/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Preet Baxi | Research">
+  <meta property="og:title" content="Research Projects | Preet Baxi — AI Safety, LLM Evaluation &amp; LIGO">
+  <meta property="og:description" content="Dedicated project sites, reproducible codebases, and active research directions by Preet Baxi across AI safety, LLM evaluation, decision systems, and LIGO physics.">
+  <meta property="og:url" content="https://www.preet-baxi.com/research/">
+  <meta property="og:image" content="https://www.preet-baxi.com/assets/portrait-high-resolution.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Research Projects | Preet Baxi">
+  <meta name="twitter:description" content="Open-source research project sites and codebases across AI safety, LLM evaluation, decision systems, and LIGO gravitational-wave monitoring.">
+  <meta name="twitter:image" content="https://www.preet-baxi.com/assets/portrait-high-resolution.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://www.preet-baxi.com/research/#webpage",
+        "name": "Research Projects | Preet Baxi",
+        "url": "https://www.preet-baxi.com/research/",
+        "description": "Research projects and open-source baselines by Preet Baxi across AI safety, LLM evaluation, decision systems, and LIGO gravitational-wave physics.",
+        "inLanguage": "en",
+        "isPartOf": {"@id": "https://www.preet-baxi.com/#website"},
+        "about": {"@id": "https://www.preet-baxi.com/#person"},
+        "mainEntity": {
+          "@type": "ItemList",
+          "name": "Public Research Project Sites by Preet Baxi",
+          "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "MetaAudit — Statistically Reliable LLM-as-a-Judge Evaluation", "url": "https://www.preet-baxi.com/MetaAudit/"},
+            {"@type": "ListItem", "position": 2, "name": "CORA — Calibration and Failure Detection Under Input Corruption", "url": "https://www.preet-baxi.com/CORA/"},
+            {"@type": "ListItem", "position": 3, "name": "Prompt Injection in Automated Résumé Screening (Findings of ACL 2026)", "url": "https://www.preet-baxi.com/Prompt_Injection_ACL26/"},
+            {"@type": "ListItem", "position": 4, "name": "LIGO O4 Continuous-Wave Hardware-Injection Monitoring (CQG 2026)", "url": "https://www.preet-baxi.com/cw-templated-pipeline/"},
+            {"@type": "ListItem", "position": 5, "name": "Cost-Efficient Adaptive LLM Orchestration (arXiv:2604.01086)", "url": "https://www.preet-baxi.com/cost-efficient-llm-orchestration/"},
+            {"@type": "ListItem", "position": 6, "name": "AHD4Inventory — Automated Inventory Policy Design with LLMs (arXiv:2609.08071)", "url": "https://www.preet-baxi.com/AHD4Inventory/"}
+          ]
         }
-      ]
-    }
-  ]
-}
-</script>
-</head><body><a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="container nav-inner"><a aria-label="Preet Baxi home" class="brand" href="/">Preet Baxi</a><nav aria-label="Main navigation" class="nav-links" data-nav=""><a aria-current="page" href="/research/">Research</a><a href="/publications.html">Publications</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav><div class="nav-actions"><button aria-label="Switch to dark mode" class="theme-toggle" data-theme-toggle="" title="Switch to dark mode" type="button">☾</button><a class="cv-button" href="../assets/Preet_Baxi_CV.pdf" rel="noopener noreferrer" target="_blank">View CV ↗</a><button aria-expanded="false" aria-label="Open menu" class="menu-toggle" data-menu-toggle="" type="button">☰</button></div></div></header>
-<main id="main"><section class="container"><nav aria-label="Breadcrumb" class="breadcrumbs"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Research</span></nav><div class="page-intro research-intro"><div class="eyebrow">RESEARCH / TWO FOCUS AREAS</div>
-<h1>AI systems. Scientific reliability.</h1><p>Two connected research areas: studying the safety and evaluation of intelligent systems, and building precise methods to validate gravitational-wave detectors. Select any project for the methods, results, and full research figure, or view the <a class="subtle-link" href="/publications.html">peer-reviewed publications list ↗</a>.</p>
-</div></section><section class="container"><nav aria-label="Jump to research area" class="research-area-nav"><span>EXPLORE AREAS</span><a class="area-link area-blue" href="#ai"><small>01</small> Artificial Intelligence</a><a class="area-link area-teal" href="#ligo"><small>02</small> LIGO &amp; Scientific Computing</a></nav></section>
-<section class="container research-area-sections">
-<section aria-labelledby="heading-ai" class="research-area" id="ai"><div class="research-area-head"><div class="research-area-index area-blue">01 / RESEARCH AREA</div><h2 id="heading-ai">Artificial Intelligence</h2><p>Red teaming, agent security, post-training, and rigorous evaluations of large language models and tool-using agents.</p></div>
-<div class="research-subarea" id="ai-safety"><div class="research-subheading"><span>01A / AI SECURITY</span><h3>AI Safety &amp; Red Teaming</h3><p>Prompt injection, agent hijacking, adversarial evaluation, and runtime defenses.</p></div><div class="project-hub-grid"><a class="compact-card tone-violet" href="/research/agentsentry.html"><div class="compact-visual"><img alt="AgentSentry runtime security architecture diagram for tool-using AI agents" decoding="async" height="535" loading="lazy" src="../assets/thumbs/AgentSentry.webp" width="950"/></div><div class="compact-text"><div class="smallcaps">Independent research</div><h3>AgentSentry</h3><p>AI agent red teaming, MCP security &amp; runtime safeguards</p><span class="link">View project ↗</span></div></a><a class="compact-card tone-rose" href="/research/prompt-injection-screening.html"><div class="compact-visual"><img alt="Prompt Injection in LLM Résumé Screening ACL 2026 research overview diagram" decoding="async" height="535" loading="lazy" src="../assets/thumbs/Prompt.webp" width="950"/></div><div class="compact-text"><div class="smallcaps">Peer-reviewed</div><h3>Prompt Injection in LLM Résumé Screening</h3><p>Manipulating automated hiring decisions through untrusted résumé content</p><span class="link">View project ↗</span></div></a><a class="compact-card tone-rose" href="/research/gaming-the-gatekeeper.html"><div class="compact-visual"><img alt="Gaming the Gatekeeper adaptive truth-preserving résumé optimization diagram" decoding="async" height="535" loading="lazy" src="../assets/thumbs/Gatekeeper.webp" width="950"/></div><div class="compact-text"><div class="smallcaps">Research in progress</div><h3>Gaming the Gatekeeper</h3><p>Adaptive, truth-preserving attacks against LLM résumé screeners</p><span class="link">View project ↗</span></div></a><a class="compact-card tone-blue" href="/research/cora.html"><div class="compact-visual"><img alt="CORA calibration and input-corruption failure detection diagram for LLM decision agents" decoding="async" height="535" loading="lazy" src="../assets/thumbs/CORA.webp" width="950"/></div><div class="compact-text"><div class="smallcaps">Independent evaluation research</div><h3>CORA</h3><p>Robustness, calibration, and failure detection in LLM decision agents</p><span class="link">View project ↗</span></div></a></div></div><div class="research-subarea" id="post-training"><div class="research-subheading"><span>01B / MODEL EVALUATION</span><h3>Post-Training &amp; Evaluation</h3><p>Human-grounded LLM evaluation, safety post-training, and reliable model decision-making.</p></div><div class="project-hub-grid"><a class="compact-card tone-blue" href="/research/metaaudit.html"><div class="compact-visual"><img alt="MetaAudit human-grounded LLM-as-a-judge prediction-powered inference diagram" decoding="async" height="535" loading="lazy" src="../assets/thumbs/MetaAudit.webp" width="950"/></div><div class="compact-text"><div class="smallcaps">Independent research</div><h3>MetaAudit</h3><p>Human-grounded, statistically valid LLM-as-a-judge evaluation</p><span class="link">View project ↗</span></div></a><a class="compact-card tone-teal" href="/research/rai-gate.html"><div class="compact-visual"><img alt="RAI-Gate LoRA SFT/DPO safety post-training and release-gate evaluation diagram" decoding="async" height="535" loading="lazy" src="../assets/thumbs/RAIGate.webp" width="950"/></div><div class="compact-text"><div class="smallcaps">Research in progress</div><h3>RAI-Gate</h3><p>Safety post-training and regression evaluation for language models</p><span class="link">View project ↗</span></div></a><a class="compact-card tone-amber" href="/research/opsagent-rl.html"><div class="compact-visual"><img alt="OpsAgent-RL verifiable-reward reinforcement learning diagram for tool-using agents" decoding="async" height="535" loading="lazy" src="../assets/thumbs/OPS.webp" width="950"/></div><div class="compact-text"><div class="smallcaps">Research in progress</div><h3>OpsAgent-RL</h3><p>Verifiable-reward training for tool-using language-model agents</p><span class="link">View project ↗</span></div></a><a class="compact-card tone-violet" href="/research/cost-aware-llm-judges.html"><div class="compact-visual"><img alt="Cost-Aware Routing of LLM Judges sequential verification framework diagram" decoding="async" height="535" loading="lazy" src="../assets/thumbs/CostAware.webp" width="950"/></div><div class="compact-text"><div class="smallcaps">Collaborative research</div><h3>Cost-Aware Routing of LLM Judges</h3><p>Sequential model selection under accuracy, cost, and latency constraints</p><span class="link">View project ↗</span></div></a></div></div></section>
-<section aria-labelledby="heading-ligo" class="research-area" id="ligo"><div class="research-area-head"><div class="research-area-index area-teal">02 / RESEARCH AREA</div><h2 id="heading-ligo">LIGO &amp; Scientific Computing</h2><p>Precision signal validation, calibration monitoring, and scientific methods for trustworthy measurements.</p></div><div class="project-hub-grid"><a class="compact-card tone-teal" href="/research/ligo-monitoring.html"><div class="compact-visual">≈</div><div class="compact-text"><div class="smallcaps">Published</div><h3>LIGO Signal Validation</h3><p>Automated detector calibration monitoring for gravitational-wave signals</p><span class="link">View project ↗</span></div></a></div></section><p class="research-area-note">Interactive panels explain the research. They do not execute live models or detector software; reported results are specific to their experimental settings.</p></section></main>
-<footer class="container footer"><span>© 2026 Preet Baxi · Research on the reliability and security of intelligent systems</span><div class="footer-links"><a href="mailto:preet.baxi.8@gmail.com">Email</a><a href="https://www.linkedin.com/in/preet-baxi/" rel="noopener noreferrer" target="_blank">LinkedIn</a><a href="https://github.com/preetb1199" rel="noopener noreferrer" target="_blank">GitHub</a><a href="https://scholar.google.com/citations?user=dpuZ0_IAAAAJ" rel="noopener noreferrer" target="_blank">Scholar</a></div></footer><script defer="" src="../assets/site.js"></script></body></html>
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.preet-baxi.com/#person",
+        "name": "Preet Baxi",
+        "url": "https://www.preet-baxi.com/",
+        "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Michigan", "url": "https://umich.edu/"}
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="top-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a class="brand" href="/">Preet Baxi <span>Research Directory</span></a>
+      <div class="nav-links" data-nav>
+        <a href="/">Home</a>
+        <a href="/research/" aria-current="page">Research</a>
+        <a href="/publications.html">Publications</a>
+        <a href="/#about">About</a>
+        <a href="/#contact">Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a class="nav-cv" href="../assets/Preet_Baxi_CV.pdf" target="_blank" rel="noopener noreferrer">CV &nearr;</a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" data-menu-toggle>&#9776;</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner hero-center">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><span aria-current="page">Research</span>
+      </nav>
+      <div class="pill-row">
+        <span class="pill pill-navy">6 Dedicated GitHub Pages Project Sites</span>
+        <span class="pill pill-teal">Reproducible MIT Code &amp; Verified Figures</span>
+        <span class="pill pill-amber">AI Safety &middot; Evaluation &middot; LIGO Physics</span>
+      </div>
+      <h1>Research Projects &amp; Open-Source Systems</h1>
+      <p class="subtitle">
+        Every public project below links directly to its dedicated GitHub Pages research site with verified results,
+        figures, equations, limitations, and reproducible code. Ongoing unpublished conference manuscripts are summarized
+        strictly at high level to preserve pre-publication integrity.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#public-sites">Browse Public Project Sites</a>
+        <a class="btn btn-secondary" href="#upcoming">Active &amp; Upcoming Baselines</a>
+        <a class="btn btn-secondary" href="/publications.html">Peer-Reviewed Publications</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="stat-strip">
+    <div class="stat-card">
+      <div class="stat-value">6 Sites</div>
+      <div class="stat-label">Live Project Pages on<br>preet-baxi.com/&lt;Repo&gt;/</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">2 Published</div>
+      <div class="stat-label">First-Author Papers in<br>Findings of ACL &amp; CQG (2026)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">2 Preprints</div>
+      <div class="stat-label">Management Science Review<br>(arXiv:2604.01086 &amp; 2609.08071)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-value">4 Baselines</div>
+      <div class="stat-label">Additional Open-Source<br>Releases Staged Locally</div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section id="public-sites">
+      <h2>Public Project Sites &amp; Codebases</h2>
+      <div class="filter-bar" role="group" aria-label="Filter research projects by area">
+        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Projects (6)</button>
+        <button class="filter-btn" type="button" data-filter="evaluation" aria-pressed="false">LLM Evaluation &amp; Reliability</button>
+        <button class="filter-btn" type="button" data-filter="security" aria-pressed="false">AI Safety &amp; Security</button>
+        <button class="filter-btn" type="button" data-filter="decision" aria-pressed="false">Decision Systems &amp; Optimization</button>
+        <button class="filter-btn" type="button" data-filter="ligo" aria-pressed="false">LIGO &amp; Physics</button>
+      </div>
+
+      <div class="grid-2">
+        <article class="project-card accent-navy" data-category="evaluation">
+          <div class="card-meta">
+            <span class="card-tag tag-navy">LLM Evaluation &middot; Frozen Baseline v4.0.0</span>
+            <span class="metric-chip">273,632 + 26,994 Evals</span>
+          </div>
+          <h3>MetaAudit: Statistically Reliable LLM-as-a-Judge Evaluation</h3>
+          <p>
+            Combines finite-population prediction-powered inference (PPI++), cluster-grouped cross-fitted ensembles
+            (<code>xPPI</code>), empirically size-matched certification, and anytime-valid without-replacement sequential
+            betting&mdash;while auditing generator truncation confounds, self-auditing parity, and MNAR reasoning exhaustion
+            across 4 model families (89/89 tests passing).
+          </p>
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/MetaAudit/">Open Project Site &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/MetaAudit" target="_blank" rel="noopener noreferrer">GitHub Code &nearr;</a>
+            <a class="card-link-ghost" href="https://www.preet-baxi.com/MetaAudit/METAAUDIT_RESEARCH_OVERVIEW.pdf" target="_blank" rel="noopener noreferrer">1-Page PDF &nearr;</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-teal" data-category="evaluation security">
+          <div class="card-meta">
+            <span class="card-tag">AI Reliability &middot; Frozen Baseline v1.0.0</span>
+            <span class="metric-chip">588,458 Evals &middot; 7 Corruptions</span>
+          </div>
+          <h3>CORA: Calibration, Failure Detection &amp; Closed-Loop Risk Under Input Corruption</h3>
+          <p>
+            Causal-by-design event-driven reliability harness tracing how realistic evidence corruptions propagate
+            across probabilistic calibration (Murphy Brier decomposition), OOD failure detection (split-conformal &amp;
+            ACI thresholding), indirect prompt-injection steering, and closed-loop decision utility (65/65 tests passing).
+          </p>
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/CORA/">Open Project Site &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/CORA" target="_blank" rel="noopener noreferrer">GitHub Code &nearr;</a>
+            <a class="card-link-ghost" href="https://www.preet-baxi.com/CORA/CORA_RESEARCH_OVERVIEW.pdf" target="_blank" rel="noopener noreferrer">1-Page PDF &nearr;</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-amber" data-category="security">
+          <div class="card-meta">
+            <span class="card-tag tag-amber">Peer-Reviewed &middot; Findings of ACL 2026</span>
+            <span class="metric-chip">First Author &middot; pp. 2942&ndash;2953</span>
+          </div>
+          <h3>Prompt Injection in Automated R&eacute;sum&eacute; Screening with LLMs</h3>
+          <p>
+            Randomized 10-candidate screening study demonstrating high single-attacker leverage in homogeneous pools
+            (up to 93.2% ASR / +6.50 ranks on DeepSeek-V3.2; 45.6% / +2.64 on GPT-4o-mini), monotonic zero-sum collapse
+            as manipulation spreads, and fairness-critical rank inversions in heterogeneous applicant pools.
+          </p>
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/Prompt_Injection_ACL26/">Open Project Site &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/Prompt_Injection_ACL26" target="_blank" rel="noopener noreferrer">GitHub Code &nearr;</a>
+            <a class="card-link-ghost" href="https://aclanthology.org/2026.findings-acl.142/" target="_blank" rel="noopener noreferrer">ACL Anthology &nearr;</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-teal" data-category="ligo">
+          <div class="card-meta">
+            <span class="card-tag">Peer-Reviewed &middot; Classical &amp; Quantum Gravity 2026</span>
+            <span class="metric-chip">First Author &middot; ~1.8&times; Tighter h<sub>0</sub></span>
+          </div>
+          <h3>LIGO O4 Continuous-Wave Hardware-Injection Monitoring</h3>
+          <p>
+            Coherent frequency-domain templated matched-filter pipeline validating strain amplitude (&minus;1.7% H1,
+            &minus;2.3% L1) and microsecond timing (&minus;3.1 / &minus;5.8 &mu;s) across 18 isolated &amp; binary O4a
+            injections, paired with a strictly typed standalone Python package and companion
+            <a href="https://github.com/preetb1199/CalculateSNRg_Python" target="_blank" rel="noopener noreferrer"><code>CalculateSNRg_Python</code></a>.
+          </p>
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/cw-templated-pipeline/">Open Project Site &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/cw-templated-pipeline" target="_blank" rel="noopener noreferrer">GitHub Code &nearr;</a>
+            <a class="card-link-ghost" href="https://doi.org/10.1088/1361-6382/ae7adb" target="_blank" rel="noopener noreferrer">CQG / DOI &nearr;</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-slate" data-category="evaluation decision">
+          <div class="card-meta">
+            <span class="card-tag tag-slate">Preprint &middot; Management Science Review</span>
+            <span class="metric-chip">82M Paths &middot; 0.063&ndash;0.070 pp MAE</span>
+          </div>
+          <h3>Cost-Efficient Adaptive LLM Orchestration (<code>arXiv:2604.01086</code>)</h3>
+          <p>
+            Clean-room Python/C99 numerical suite for sequential binary classification across 18 &mu;-MATH LLMs,
+            pairing Gamma-mixture Monte Carlo simulation, exact pathwise CRN Jensen gap decomposition, and 1D/2D
+            Bellman dynamic programming (up to 17.63% lower cost vs. best single LLM; 20/20 CI tests).
+          </p>
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/cost-efficient-llm-orchestration/">Open Project Site &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/cost-efficient-llm-orchestration" target="_blank" rel="noopener noreferrer">GitHub Code &nearr;</a>
+            <a class="card-link-ghost" href="https://arxiv.org/abs/2604.01086" target="_blank" rel="noopener noreferrer">arXiv &nearr;</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-slate" data-category="decision">
+          <div class="card-meta">
+            <span class="card-tag tag-slate">Preprint &middot; Management Science Review</span>
+            <span class="metric-chip">arXiv:2609.08071 &middot; EoH</span>
+          </div>
+          <h3>AHD4Inventory (AIPS): Automated Inventory Policy Design with LLMs</h3>
+          <p>
+            Evolution of Heuristics (EoH) program-synthesis framework combining LLM evolutionary operators, inner
+            SciPy continuous parameter tuning, Numba-accelerated lost-sales fixed-lead-time simulation, and trajectory
+            reflection to discover interpretable ordering policies.
+          </p>
+          <div class="card-actions">
+            <a class="card-link-primary" href="https://www.preet-baxi.com/AHD4Inventory/">Open Project Site &rarr;</a>
+            <a class="card-link-ghost" href="https://github.com/preetb1199/AHD4Inventory" target="_blank" rel="noopener noreferrer">GitHub Code &nearr;</a>
+            <a class="card-link-ghost" href="https://arxiv.org/abs/2609.08071" target="_blank" rel="noopener noreferrer">arXiv &nearr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="upcoming">
+      <h2>Active Research &amp; Upcoming Open-Source Baselines</h2>
+      <div class="callout">
+        <strong>Pre-Publication Notice:</strong> The baselines below are actively being finalized for open-source
+        release while follow-up conference manuscripts remain in preparation. High-level problem scopes are listed
+        here; public repositories and dedicated project sites will be linked directly once published.
+      </div>
+      <div class="grid-2">
+        <article class="project-card">
+          <div class="card-meta">
+            <span class="card-tag tag-navy">Agentic AI Security</span>
+            <span class="metric-chip">v3.2.1 Baseline Staged</span>
+          </div>
+          <h3>AgentSentry &mdash; Runtime Security for Tool-Using AI Agents</h3>
+          <p>
+            Fail-closed pre-execution provenance tracking, capability attestation, and red-teaming harnesses evaluating
+            indirect prompt injection and hijacking across MCP servers and multi-step tool trajectories.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="card-meta">
+            <span class="card-tag tag-amber">Strategic Robustness</span>
+            <span class="metric-chip">v2.1 Harness Staged</span>
+          </div>
+          <h3>Gaming the Gatekeeper &mdash; Truth-Constrained Strategic Optimization</h3>
+          <p>
+            Zero-PII evaluation framework probing how strictly factual, non-fabricating presentation shifts influence
+            LLM evaluators and how structured defenses preserve ranking validity.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="card-meta">
+            <span class="card-tag">Agentic RL</span>
+            <span class="metric-chip">v1.0 Testbed Staged</span>
+          </div>
+          <h3>OpsAgent-RL &mdash; Verifiable-Reward RL for Tool-Using Agents</h3>
+          <p>
+            Pure-PyTorch LoRA post-training testbed combining a Common Random Numbers fulfillment-center POMDP
+            simulator, 7 allow-listed JSON tools, SFT/RFT/DPO/IPO/GRPO trainers, and off-policy evaluation.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="card-meta">
+            <span class="card-tag">Safety Post-Training</span>
+            <span class="metric-chip">v1.0 Pipeline Staged</span>
+          </div>
+          <h3>RAI-Gate / Injection-Defense &mdash; Audited SFT &amp; DPO Post-Training</h3>
+          <p>
+            Leak-audited LoRA SFT &amp; DPO post-training pipeline for indirect prompt-injection resilience on BIPIA and
+            r&eacute;sum&eacute;-screening transfer, with exact gradient-accumulation DPO fixes and statistical testing.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 Preet Baxi &middot; University of Michigan</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/publications.html">Publications</a>
+        <a href="https://github.com/preetb1199" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=dpuZ0_IAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="mailto:preet.baxi.8@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="../assets/site.js"></script>
+</body>
+</html>

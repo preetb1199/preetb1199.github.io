@@ -23,26 +23,9 @@ EXPECTED_PAGES = {
     "index.html": f"{BASE_URL}/",
     "publications.html": f"{BASE_URL}/publications.html",
     "research/index.html": f"{BASE_URL}/research/",
-    "research/agentsentry.html": f"{BASE_URL}/research/agentsentry.html",
-    "research/cora.html": f"{BASE_URL}/research/cora.html",
-    "research/cost-aware-llm-judges.html": f"{BASE_URL}/research/cost-aware-llm-judges.html",
-    "research/gaming-the-gatekeeper.html": f"{BASE_URL}/research/gaming-the-gatekeeper.html",
-    "research/ligo-monitoring.html": f"{BASE_URL}/research/ligo-monitoring.html",
-    "research/metaaudit.html": f"{BASE_URL}/research/metaaudit.html",
-    "research/opsagent-rl.html": f"{BASE_URL}/research/opsagent-rl.html",
-    "research/prompt-injection-screening.html": f"{BASE_URL}/research/prompt-injection-screening.html",
-    "research/rai-gate.html": f"{BASE_URL}/research/rai-gate.html",
 }
 
-UNPUBLISHED_PORTFOLIO_PAGES = {
-    "research/agentsentry.html",
-    "research/cora.html",
-    "research/metaaudit.html",
-    "research/gaming-the-gatekeeper.html",
-    "research/rai-gate.html",
-    "research/opsagent-rl.html",
-    "research/cost-aware-llm-judges.html",
-}
+UNPUBLISHED_PORTFOLIO_PAGES: set[str] = set()
 
 
 class PageParser(HTMLParser):
